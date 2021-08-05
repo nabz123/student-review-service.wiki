@@ -8,8 +8,8 @@ Week 2:
 
 Nabeel 
 
-Week 1:
+Week 1: I was given the task to use react for front-end, therefore I've been learning and watching videos on how to use react for the frontend.
 
-Week 2:
+Week 2: I have continued to touch up on my js skills from web 1 and have created a review page that use of a database.
 
 
